@@ -1,0 +1,39 @@
+  plugin from 09a9058 Finish pass: write docs and failure tests yourself in a small project
+~\source\repos\claude-code-autopilot-src\arena-runs\v4-20261203\minisql-with-diet4\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v4-20261203\minisql-with-diet4\minisql-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v4-20261203\minisql-with-diet4\minisql-with-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $64.3477 spent or reserved of $87.00 cap; this run's budget $3.0
+{"wall_s": 1094.9, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 4692756, "cost_usd": 2.8922948999999996, "num_turns": 45, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $67.2400 spent or reserved of $87.00 cap; this run's budget $3.0
+{"wall_s": 1073.4, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 7411990, "cost_usd": 2.9816504000000013, "num_turns": 67, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $70.2216 spent or reserved of $87.00 cap; this run's budget $3.0
+{"wall_s": 672.2, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 2914003, "cost_usd": 2.0143657000000004, "num_turns": 31, "engaged": true}
+  plugin from 1624256 Arena variant: the finish-pass review of a small project runs on sonnet
+~\source\repos\claude-code-autopilot-src\arena-runs\v4-20261203\minisql-with-sonnetrev\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v4-20261203\minisql-with-sonnetrev\minisql-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v4-20261203\minisql-with-sonnetrev\minisql-with-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $72.2360 spent or reserved of $87.00 cap; this run's budget $3.0
+{"wall_s": 981.6, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 3396872, "cost_usd": 2.2943178999999994, "num_turns": 32, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $74.5303 spent or reserved of $87.00 cap; this run's budget $3.0
+{"wall_s": 788.3, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 5166005, "cost_usd": 1.970859, "num_turns": 47, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $76.5012 spent or reserved of $87.00 cap; this run's budget $3.0
+{"wall_s": 935.0, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 3285988, "cost_usd": 2.2659157, "num_turns": 36, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $78.7671 spent or reserved of $87.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.035762300000000004, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 6.0, "error_handling": 8.0, "readability": 7.0, "docs": 8.0}, "reason": "The submission is a cleanly layered mini SQL engine (lexer, parser, expression evaluation, storage, database), with clear error types that carry line and column and a README that states usage and limits. The one test file has 27 tests, which looks thin for this much functionality, and I did not read the lexer, expr, storage or database modules or the tests in detail."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $78.8029 spent or reserved of $87.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0505378, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 9.0, "readability": 7.0, "docs": 9.0}, "reason": "This is a well-layered mini SQL engine (lexer, parser, expressions, schema, engine, storage) with atomic statements, precise error positions, a thorough README that states its limits, and extensive edge-case tests. The dense, terse code and some hacks like `getattr` on `unique_cache` keep readability down."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $78.8534 spent or reserved of $87.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0513143, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 9.0, "readability": 7.0, "docs": 8.0}, "reason": "A cleanly layered mini SQL engine (lexer, parser, expr, storage, database) with atomic statements, transactions, precise error positions, a thorough README and an edge-case-heavy test suite, though some code is dense and terse."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $78.9047 spent or reserved of $87.00 cap; this judgement's budget $0.5
+{"error": "no valid overall score (1-10) in the judge's answer", "model": "sonnet", "cost_usd": 0.0524869}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $78.9572 spent or reserved of $87.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.040235400000000004, "overall": 9.0, "scores": {"architecture": 9.0, "tests": 8.0, "error_handling": 9.0, "readability": 8.0, "docs": 9.0}, "reason": "A cleanly layered mini SQL engine (lexer, parser, evaluator, database, storage) with precise line and column error reporting, edge-case-heavy tests and a thorough README, though I only read part of the code and tests."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $78.9974 spent or reserved of $87.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.040864899999999996, "overall": 9.0, "scores": {"architecture": 9.0, "tests": 9.0, "error_handling": 9.0, "readability": 8.0, "docs": 9.0}, "reason": "A cleanly layered mini SQL engine (lexer, parser, evaluator, storage, immutable model) with precise error positions, atomic persistence, a thorough README and detailed edge-case tests; the parser uses untyped tuple/namespace nodes, which is a minor weakness."}
+== minisql-with-diet4
+model   task     arm   n  err  score  sd     min     max     wall_s   solve_s  calls  ctx0     tokens       tok@solve    after%  $total  $/run  x$  qual  eff  note
+sonnet  minisql  with  3  0    0.99   0.004  0.9874  0.9937  946.833  350.1    45.0   47737.0  5641239.667  1270077.667  74%     7.8883  2.629  -   0.8   -    n<5: not publishable
+== minisql-with-sonnetrev
+model   task     arm   n  err  score  sd     min     max  wall_s   solve_s  calls   ctx0       tokens     tok@solve    after%  $total  $/run  x$  qual  eff  note
+sonnet  minisql  with  3  0    0.996  0.004  0.9937  1.0  901.633  423.567  35.667  47785.667  4757272.0  1530696.333  68%     6.5311  2.177  -   0.9   -    n<5: not publishable
+Arena v4 finished.

@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0663781,
+  "overall": 9.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 9.0,
+    "error_handling": 9.0,
+    "readability": 8.0,
+    "docs": 8.0
+  },
+  "reason": "This is a cleanly layered mini SQL engine (lexer, parser, AST, engine, storage) with precise error positions, atomic statements and transactions, and thorough tests for edge cases, corrupt files and write failures. The README states its limits clearly, but the parser classes and methods have almost no docstrings."
+}

@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.054548400000000004,
+  "overall": 7.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 8.0,
+    "readability": 6.0,
+    "docs": 3.0
+  },
+  "reason": "The code is well split into parser, quoting, config and errors modules, with precise error positions and thorough edge-case tests, but the README is minimal and has a broken example, and the code has dense logic and few docstrings or comments."
+}

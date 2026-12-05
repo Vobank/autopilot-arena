@@ -1,0 +1,14 @@
+{
+  "calls": 7,
+  "subagent_calls": 0,
+  "start_context": 24874,
+  "solve_s": 41.6,
+  "solved_by": "end",
+  "tokens_to_solve": 260064,
+  "tokens_total": 260064,
+  "after_solve_share": 0.0,
+  "cost_by_model": {
+    "claude-sonnet-5-5": 0.247
+  },
+  "opus_share": 0.0
+}

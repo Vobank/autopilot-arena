@@ -1,0 +1,21 @@
+pending: 7
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $24.8675 spent or reserved of $65.00 cap; this run's budget $3.0
+{"wall_s": 558.7, "exit_code": 0, "timed_out": false, "model": "haiku", "budget_usd": 3.0, "tokens": 464396, "cost_usd": 0.8463411400000002, "num_turns": 3, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $25.7138 spent or reserved of $65.00 cap; this run's budget $3.0
+{"wall_s": 590.5, "exit_code": 0, "timed_out": false, "model": "haiku", "budget_usd": 3.0, "tokens": 155376, "cost_usd": 0.9684558700000002, "num_turns": 1, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $26.6823 spent or reserved of $65.00 cap; this run's budget $3.0
+{"wall_s": 170.1, "exit_code": 0, "timed_out": false, "model": "haiku", "budget_usd": 3.0, "tokens": 842888, "cost_usd": 0.034077289999999996, "num_turns": 19, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $26.7164 spent or reserved of $65.00 cap; this run's budget $3.0
+{"wall_s": 196.8, "exit_code": 0, "timed_out": false, "model": "haiku", "budget_usd": 3.0, "tokens": 873666, "cost_usd": 0.040041939999999984, "num_turns": 24, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $26.7564 spent or reserved of $65.00 cap; this run's budget $3.0
+{"wall_s": 193.3, "exit_code": 0, "timed_out": false, "model": "haiku", "budget_usd": 3.0, "tokens": 1531647, "cost_usd": 0.044987915, "num_turns": 24, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $26.8014 spent or reserved of $65.00 cap; this run's budget $3.0
+{"wall_s": 164.9, "exit_code": 0, "timed_out": false, "model": "haiku", "budget_usd": 3.0, "tokens": 703902, "cost_usd": 0.032818095, "num_turns": 20, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $26.8342 spent or reserved of $65.00 cap; this run's budget $3.0
+{"wall_s": 200.0, "exit_code": 0, "timed_out": false, "model": "haiku", "budget_usd": 3.0, "tokens": 994200, "cost_usd": 0.041009709999999984, "num_turns": 21, "engaged": null}
+model  task    arm      n  err  score  sd   min  max  wall_s  tokens     $total  $/run  note
+haiku  cron    with     5  0    1.0    0.0  1.0  1.0  672.1   468071.4   4.5018  0.9    1: autopilot NOT engaged
+haiku  cron    without  5  0    1.0    0.0  1.0  1.0  261.32  1161938.4  0.2304  0.046
+haiku  semver  with     5  0    1.0    0.0  1.0  1.0  695.32  3058286.2  6.9926  1.399
+haiku  semver  without  5  0    1.0    0.0  1.0  1.0  185.02  989260.6   0.1929  0.039
+Haiku resume finished.

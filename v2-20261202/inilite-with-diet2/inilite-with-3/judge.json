@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0593885,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 5.0
+  },
+  "reason": "A cleanly layered INI parser and writer with precise line/column errors, careful handling of edge cases, and thorough tests. The README is terse and the dialect rules (quoting, continuation lines, inheritance) are barely documented."
+}

@@ -1,0 +1,13 @@
+  plugin from 100baf6 Arena v7 experiment: lanes up to 10 on this branch (main keeps 1-6 until the Arena says otherwise)
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes1-sonnet\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes1-sonnet\minisql-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes3-sonnet\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes3-sonnet\minisql-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes6-sonnet\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes6-sonnet\minisql-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes10-sonnet\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v7-20261205\minisql-with-lanes10-sonnet\minisql-with-2
+== round 1, lanes=1 : minisql-with-1
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $87.0090 spent or reserved of $150.00 cap; this run's budget $3.0
+{"wall_s": 1320.5, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 4339626, "cost_usd": 2.6951058999999997, "num_turns": 46, "engaged": true}
+== round 1, lanes=3 : minisql-with-1

@@ -1,0 +1,17 @@
+Subscription token OK
+  plugin from 0e3b5df Docs match behaviour: effective lanes printed at start, wake relay helpers, Computer off link, doctor family header
+~\source\repos\claude-code-autopilot-src\arena-runs\v6-20261204\minisql-with-main6-sonnet\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v6-20261204\minisql-with-main6-sonnet\minisql-with-2
+powershell : arena run refused or failed (exit 1): nothing is judged
+At line:1 char:302
++ ... tch {} } }; powershell -NoProfile -ExecutionPolicy Bypass -File "C:\U ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (arena run refus...thing is judged:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+At ~\source\repos\claude-code-autopilot-src\arena-runs\run-v6.ps1:50 char:32
++ ... DE -ne 0) { throw "arena run refused or failed (exit $LASTEXITCODE):  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (arena run refus...thing is judged:String) [], RuntimeException
+    + FullyQualifiedErrorId : arena run refused or failed (exit 1): nothing is judged
+ 

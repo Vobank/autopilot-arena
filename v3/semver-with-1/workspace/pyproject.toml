@@ -1,0 +1,12 @@
+[project]
+name = "semver"
+version = "0.1.0"
+description = "Semantic versioning: parsing, precedence and range matching (standard library only)."
+requires-python = ">=3.8"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["semver"]

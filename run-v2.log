@@ -1,0 +1,58 @@
+  plugin from ebf8af8 Arena: hard task minisql (tiny SQL engine with persistence, 159 hidden tests)
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\inilite-with-diet2\inilite-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\inilite-with-diet2\inilite-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\inilite-with-diet2\inilite-with-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $43.0314 spent or reserved of $64.00 cap; this run's budget $3.0
+{"wall_s": 672.9, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 3446725, "cost_usd": 1.5376467, "num_turns": 57, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $44.5690 spent or reserved of $64.00 cap; this run's budget $3.0
+{"wall_s": 481.0, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 2735995, "cost_usd": 1.1486161, "num_turns": 50, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $45.7177 spent or reserved of $64.00 cap; this run's budget $3.0
+{"wall_s": 1055.9, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 3998155, "cost_usd": 2.3687624000000005, "num_turns": 65, "engaged": true}
+  plugin from ebf8af8 Arena: hard task minisql (tiny SQL engine with persistence, 159 hidden tests)
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\minisql-without\minisql-without-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\minisql-without\minisql-without-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\minisql-without\minisql-without-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $48.0864 spent or reserved of $64.00 cap; this run's budget $4.0
+{"wall_s": 360.0, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 4.0, "tokens": 1152338, "cost_usd": 0.833383, "num_turns": 17, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $48.9198 spent or reserved of $64.00 cap; this run's budget $4.0
+{"wall_s": 342.2, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 4.0, "tokens": 1261131, "cost_usd": 0.8451284, "num_turns": 20, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $49.7649 spent or reserved of $64.00 cap; this run's budget $4.0
+{"wall_s": 329.4, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 4.0, "tokens": 769872, "cost_usd": 0.7410571, "num_turns": 15, "engaged": null}
+  plugin from ebf8af8 Arena: hard task minisql (tiny SQL engine with persistence, 159 hidden tests)
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\minisql-with-diet2\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\minisql-with-diet2\minisql-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v2-20261202\minisql-with-diet2\minisql-with-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $50.5060 spent or reserved of $64.00 cap; this run's budget $5.0
+{"wall_s": 925.2, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 5.0, "tokens": 4388054, "cost_usd": 2.2389631000000003, "num_turns": 43, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $52.7449 spent or reserved of $64.00 cap; this run's budget $5.0
+{"wall_s": 441.3, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 5.0, "tokens": 3100833, "cost_usd": 1.2227809999999997, "num_turns": 33, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $53.9677 spent or reserved of $64.00 cap; this run's budget $5.0
+{"wall_s": 1531.4, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 5.0, "tokens": 8098604, "cost_usd": 3.3789587000000014, "num_turns": 67, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.3467 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.044514200000000004, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 6.0, "error_handling": 8.0, "readability": 7.0, "docs": 5.0}, "reason": "A cleanly layered, stdlib-only INI parser with careful error reporting (line and column), round-trip editing and interpolation. The README is brief, the tests are one file with 21 cases, and a few functions are dense and sparsely commented."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.3912 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.05328720000000001, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 9.0, "readability": 7.0, "docs": 5.0}, "reason": "This is a well-structured stdlib INI library with a clean parser/config split, precise line and column errors, and dense edge-case tests, but its README is terse and the tests are compact and sparsely documented."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.4445 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0593885, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 9.0, "readability": 7.0, "docs": 5.0}, "reason": "A cleanly layered INI parser and writer with precise line/column errors, careful handling of edge cases, and thorough tests. The README is terse and the dialect rules (quoting, continuation lines, inheritance) are barely documented."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.5039 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0663781, "overall": 9.0, "scores": {"architecture": 8.0, "tests": 9.0, "error_handling": 9.0, "readability": 8.0, "docs": 8.0}, "reason": "This is a cleanly layered mini SQL engine (lexer, parser, AST, engine, storage) with precise error positions, atomic statements and transactions, and thorough tests for edge cases, corrupt files and write failures. The README states its limits clearly, but the parser classes and methods have almost no docstrings."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.5703 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.034346100000000004, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 6.0, "error_handling": 8.0, "readability": 8.0, "docs": 7.0}, "reason": "A well-layered, copy-on-write mini SQL engine with deliberate error types and a concise README, but its test suite is a single file with only 24 tests for a fairly large feature set."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.6046 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.06565340000000001, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 9.0, "readability": 7.0, "docs": 7.0}, "reason": "A cleanly split, dependency-free SQL engine with copy-on-write atomic statements, careful error handling and an edge-case-heavy test suite, held back by a long `_select` function, a few dense lines, and docstrings that are sparse beyond the README."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.6703 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.039515, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 9.0, "readability": 7.0, "docs": 2.0}, "reason": "The code is well structured, with a lexer, parser, executor and storage layer, and it reports errors with line and column positions and has thorough tests. The README is a single line that says 'Not implemented yet', and the parser is dense with little commenting, so docs and readability score lower."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.7098 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0549136, "overall": 8.0, "scores": {"architecture": null, "tests": null, "error_handling": null, "readability": null, "docs": null}, "reason": "A cleanly layered mini SQL engine (lexer, parser, evaluator, query, engine, storage) with positioned error messages and thorough tests covering failures, atomicity and persistence, but the README is minimal and the parser has few docstrings or comments."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $57.7647 spent or reserved of $64.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.035149, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 7.0, "docs": 2.0}, "reason": "The SQL engine is cleanly split into lexer, parser, expression, schema, storage and database modules, and its tests check error positions and edge cases. The README is a one-line stub that says \"Not implemented yet\", and the parser has few docstrings or comments, which holds the docs and readability scores down."}
+== inilite-with-diet2
+model   task     arm   n  err  score  sd   min  max  wall_s  solve_s  calls   ctx0       tokens       tok@solve    after%  $total  $/run  x$  qual   eff  note
+sonnet  inilite  with  3  0    1.0    0.0  1.0  1.0  736.6   260.633  39.667  40689.667  4132808.667  1329768.667  66%     5.055   1.685  -   0.767  -    n<5: not publishable
+== minisql-with-diet2
+model   task     arm   n  err  score  sd     min     max  wall_s   solve_s  calls   ctx0       tokens       tok@solve  after%  $total  $/run  x$  qual   eff  note
+sonnet  minisql  with  3  0    0.996  0.004  0.9937  1.0  965.967  382.967  45.333  47058.667  5793545.667  1462366.0  67%     6.8407  2.28   -   0.833  -    n<5: not publishable
+== minisql-without
+model   task     arm      n  err  score  sd     min     max  wall_s   solve_s  calls   ctx0     tokens       tok@solve   after%  $total  $/run  x$    qual   eff   note
+sonnet  minisql  without  3  0    0.998  0.004  0.9937  1.0  343.867  221.2    15.333  29052.0  1007642.667  921103.333  9%      2.4196  0.807  x1.0  0.733  x1.0  n<5: not publishable
+Diet Arena finished. Tell autopilot that the Arena is done.

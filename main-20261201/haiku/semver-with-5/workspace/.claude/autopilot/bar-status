@@ -1,0 +1,16 @@
+# autopilot bar-status: written by autopilot-verify-bar.sh; read by the status line and the review packet
+updated=1796143372
+total=10
+claimed=0
+verified=9
+judged=1
+gap=0
+check	pass	1796143373	0	0	python -m unittest tests.test_version -q	B1 `Version.parse` accepts only the grammar; rejects `v` prefix, spaces, leading zeros, empty identifiers
+check	pass	1796143373	0	0	python -m unittest tests.test_version -q	B2 Precedence per SemVer 2.0; BUILD ignored by ordering and `==`; `hash` consistent
+check	pass	1796143373	1	0	python -m unittest tests.test_version -q	B3 `str(v)` round-trips
+check	pass	1796143374	0	0	python -m unittest tests.test_ranges -q	B4 Comparators: operators, partial versions, x/X/* wildcards, invalid forms raise
+check	pass	1796143374	0	0	python -m unittest tests.test_ranges -q	B5 Caret, tilde, hyphen ranges
+check	pass	1796143375	0	0	python -m unittest tests.test_ranges -q	B6 OR of AND-sets; empty range/set = any
+check	pass	1796143375	0	0	python -m unittest tests.test_ranges -q	B7 Prerelease inclusion rule
+check	pass	1796143375	1	0	python -m unittest tests.test_helpers -q	B8 `max_satisfying` and `sort_versions` (stable, skip/raise rules)
+check	pass	1796143376	0	0	python -m unittest tests.test_helpers -q	B9 Package exports exactly the four names

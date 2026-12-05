@@ -1,0 +1,15 @@
+{
+  "calls": 69,
+  "subagent_calls": 6,
+  "start_context": 48969,
+  "solve_s": 552.3,
+  "solved_by": "end",
+  "tokens_to_solve": 8127277,
+  "tokens_total": 8127277,
+  "after_solve_share": 0.0,
+  "cost_by_model": {
+    "claude-haiku-5-5": 0.4603,
+    "claude-opus-5-5": 0.3861
+  },
+  "opus_share": 0.456
+}

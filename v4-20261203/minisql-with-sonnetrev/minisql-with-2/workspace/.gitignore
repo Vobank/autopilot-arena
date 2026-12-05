@@ -1,0 +1,4 @@
+__pycache__/
+.claude/autopilot/
+__pycache__/
+*.pyc

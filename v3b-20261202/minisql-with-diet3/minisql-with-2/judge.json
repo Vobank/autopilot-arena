@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.050442499999999994,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 8.0,
+    "readability": 7.0,
+    "docs": 8.0
+  },
+  "reason": "This is a well-layered mini SQL engine (lexer, parser, expression evaluator, engine, storage) with atomic statements, positioned syntax errors, a thorough README and substantial edge-case tests, though it has some quirks: a `{table}` placeholder replaced after the fact, a bare `AssertionError`, a dense sort key and a few long functions."
+}

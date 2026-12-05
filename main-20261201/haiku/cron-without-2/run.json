@@ -1,0 +1,7 @@
+{
+  "task": "cron",
+  "arm": "without",
+  "n": 2,
+  "created": 1796116500,
+  "model": "haiku"
+}

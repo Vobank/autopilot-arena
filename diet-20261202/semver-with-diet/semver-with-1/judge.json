@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.049777100000000005,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 8.0,
+    "readability": 7.0,
+    "docs": 6.0
+  },
+  "reason": "A compact, well-separated semver library with a thorough SemVer 2.0 and range implementation, strong edge-case and invalid-input tests, and deliberate ValueErrors. Docs are brief and some code is dense, and a few tests sit after the `__main__` guard."
+}

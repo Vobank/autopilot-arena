@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.035762300000000004,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 6.0,
+    "error_handling": 8.0,
+    "readability": 7.0,
+    "docs": 8.0
+  },
+  "reason": "The submission is a cleanly layered mini SQL engine (lexer, parser, expression evaluation, storage, database), with clear error types that carry line and column and a README that states usage and limits. The one test file has 27 tests, which looks thin for this much functionality, and I did not read the lexer, expr, storage or database modules or the tests in detail."
+}

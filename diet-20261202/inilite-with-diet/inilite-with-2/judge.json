@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0522597,
+  "overall": 7.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 8.0,
+    "readability": 6.0,
+    "docs": 5.0
+  },
+  "reason": "The code is cleanly split into text helpers, parser, config and errors, with precise line/column parse errors and thorough edge-case tests. Readability is hurt by terse test names and variables, sparse docstrings, and a minimal README."
+}

@@ -1,0 +1,11 @@
+{
+  "wall_s": 223.3,
+  "exit_code": 0,
+  "timed_out": false,
+  "model": "haiku",
+  "budget_usd": 3.0,
+  "tokens": 884444,
+  "cost_usd": 0.04258838,
+  "num_turns": 22,
+  "engaged": null
+}

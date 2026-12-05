@@ -1,0 +1,12 @@
+{
+  "calls": 1,
+  "subagent_calls": 0,
+  "start_context": 0,
+  "solve_s": 0.0,
+  "solved_by": "end",
+  "tokens_to_solve": 0,
+  "tokens_total": 0,
+  "after_solve_share": null,
+  "cost_by_model": {},
+  "opus_share": null
+}

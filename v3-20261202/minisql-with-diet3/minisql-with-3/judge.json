@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.026195200000000002,
+  "overall": 2.0,
+  "scores": {
+    "architecture": 2.0,
+    "tests": 1.0,
+    "error_handling": 2.0,
+    "readability": 4.0,
+    "docs": 2.0
+  },
+  "reason": "The submission is only a stub: a Database class whose methods all raise NotImplementedError, two empty exception classes, no tests, and a one-line README saying it is not implemented."
+}

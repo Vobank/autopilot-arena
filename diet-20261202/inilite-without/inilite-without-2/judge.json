@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.04182519999999999,
+  "overall": 7.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 7.0,
+    "error_handling": 8.0,
+    "readability": 7.0,
+    "docs": 3.0
+  },
+  "reason": "The parser is cleanly split into modules and reports precise line and column errors, with dense but meaningful edge-case tests, but the README is minimal and its example has broken newlines, and the docstrings are sparse."
+}

@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.06565340000000001,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 7.0
+  },
+  "reason": "A cleanly split, dependency-free SQL engine with copy-on-write atomic statements, careful error handling and an edge-case-heavy test suite, held back by a long `_select` function, a few dense lines, and docstrings that are sparse beyond the README."
+}

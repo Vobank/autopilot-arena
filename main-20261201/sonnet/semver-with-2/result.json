@@ -1,0 +1,11 @@
+{
+  "wall_s": 119.2,
+  "exit_code": 0,
+  "timed_out": false,
+  "model": "sonnet",
+  "budget_usd": 3.0,
+  "tokens": 1122936,
+  "cost_usd": 0.40500359999999996,
+  "num_turns": 20,
+  "engaged": true
+}

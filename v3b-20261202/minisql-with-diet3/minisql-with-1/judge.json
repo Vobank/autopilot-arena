@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0501873,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 9.0
+  },
+  "reason": "A cleanly layered mini SQL engine (lexer, parser, expression evaluator, storage, database) with a thorough README, a deliberate error model with atomic statements and rollback, and extensive edge-case tests. The weaknesses are that `_select` is long and tuple-indexed AST nodes make parts of it dense."
+}

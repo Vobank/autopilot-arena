@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.035149,
+  "overall": 7.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 8.0,
+    "readability": 7.0,
+    "docs": 2.0
+  },
+  "reason": "The SQL engine is cleanly split into lexer, parser, expression, schema, storage and database modules, and its tests check error positions and edge cases. The README is a one-line stub that says \"Not implemented yet\", and the parser has few docstrings or comments, which holds the docs and readability scores down."
+}

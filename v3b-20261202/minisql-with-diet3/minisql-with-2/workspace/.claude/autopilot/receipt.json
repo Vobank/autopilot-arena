@@ -1,0 +1,16 @@
+{
+ "base": "792ce58566b85086e9978b2b6558202ff2d130c3",
+ "entries": [
+  {
+   "commit": "345347d0e3c293ed5f299f1d86cd1dc254b65fc9",
+   "gates": [],
+   "hash": "b09fe37d44fbfac280f18fcbf66e2763becfbc6fa89a948f5f3446ec5a6e58ae",
+   "reviews": [],
+   "tree": "a91c08ffc6a89f69b916c597575ae7c9411850f5"
+  }
+ ],
+ "head": "345347d0e3c293ed5f299f1d86cd1dc254b65fc9",
+ "head_hash": "b09fe37d44fbfac280f18fcbf66e2763becfbc6fa89a948f5f3446ec5a6e58ae",
+ "note": "This receipt proves consistency (the chain was not edited after it was written), not truth: the gate and review records are whatever the run wrote down. Unsigned, it also does not prove who wrote it. Re-running the recorded commands (verify.py --replay --run-commands) executes whatever the receipt contains.",
+ "version": 1
+}

@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0468474,
+  "overall": 7.0,
+  "scores": {
+    "architecture": 7.0,
+    "tests": 8.0,
+    "error_handling": 8.0,
+    "readability": 6.0,
+    "docs": 3.0
+  },
+  "reason": "The parser has a clean split into modules, precise line/column errors and thorough edge-case tests, but the README is two lines and most methods have no docstrings or comments, so the dialect's rules are hard to learn."
+}

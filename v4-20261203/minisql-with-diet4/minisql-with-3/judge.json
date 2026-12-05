@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0513143,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 8.0
+  },
+  "reason": "A cleanly layered mini SQL engine (lexer, parser, expr, storage, database) with atomic statements, transactions, precise error positions, a thorough README and an edge-case-heavy test suite, though some code is dense and terse."
+}

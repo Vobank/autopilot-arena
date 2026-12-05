@@ -1,0 +1,83 @@
+  plugin from fac4602 diet review: doctor says idle_limit 3; Arena efficiency bisects the solve commit (≤ log2 n scorings), never scores a failed run, includes the commit's second; Stop reason names the quality gates and the skill; opus also for security-critical reviews
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-without\inilite-without-1
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-without\inilite-without-2
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-without\inilite-without-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $26.8752 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 191.9, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 366604, "cost_usd": 0.4111188, "num_turns": 11, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $27.2863 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 169.3, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 630601, "cost_usd": 0.39530570000000004, "num_turns": 20, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $27.6816 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 209.0, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 895934, "cost_usd": 0.47371490000000005, "num_turns": 23, "engaged": null}
+  plugin from 88a9a95 arena: inilite task only (baseline for the token-diet comparison; plugin = main)
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-with-main\inilite-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-with-main\inilite-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-with-main\inilite-with-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $28.1553 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 296.3, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 3246647, "cost_usd": 0.9427774000000001, "num_turns": 44, "engaged": false}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $29.0981 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 671.9, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 2280853, "cost_usd": 2.250376000000001, "num_turns": 17, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $31.3485 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 814.2, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 455986, "cost_usd": 2.415935, "num_turns": 4, "engaged": true}
+  plugin from fac4602 diet review: doctor says idle_limit 3; Arena efficiency bisects the solve commit (≤ log2 n scorings), never scores a failed run, includes the commit's second; Stop reason names the quality gates and the skill; opus also for security-critical reviews
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-with-diet\inilite-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-with-diet\inilite-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\inilite-with-diet\inilite-with-3
+powershell : arena: run inilite-with-3 cost $3.2322579, over its $3.0 budget: recorded, stopping the batch
+At line:1 char:302
++ ... tch {} } }; powershell -ExecutionPolicy Bypass -File "$HOME\source\re ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (arena: run inil...pping the batch:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $33.7644 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 728.5, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 3715170, "cost_usd": 2.2099779, "num_turns": 52, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $35.9744 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 673.5, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 4098639, "cost_usd": 1.6694343, "num_turns": 59, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $37.6439 spent or reserved of $45.00 cap; this run's budget $3.0
+  plugin from fac4602 diet review: doctor says idle_limit 3; Arena efficiency bisects the solve commit (≤ log2 n scorings), never scores a failed run, includes the commit's second; Stop reason names the quality gates and the skill; opus also for security-critical reviews
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\semver-with-diet\semver-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\semver-with-diet\semver-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\diet-20261202\semver-with-diet\semver-with-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $40.8761 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 225.7, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 1476163, "cost_usd": 0.6542115999999999, "num_turns": 28, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $41.5303 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 146.5, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 1187457, "cost_usd": 0.44010390000000005, "num_turns": 25, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $41.9704 spent or reserved of $45.00 cap; this run's budget $3.0
+{"wall_s": 149.4, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 1176791, "cost_usd": 0.4300321999999999, "num_turns": 24, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.4005 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.054548400000000004, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 6.0, "docs": 3.0}, "reason": "The code is well split into parser, quoting, config and errors modules, with precise error positions and thorough edge-case tests, but the README is minimal and has a broken example, and the code has dense logic and few docstrings or comments."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.4550 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0522597, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 6.0, "docs": 5.0}, "reason": "The code is cleanly split into text helpers, parser, config and errors, with precise line/column parse errors and thorough edge-case tests. Readability is hurt by terse test names and variables, sparse docstrings, and a minimal README."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.5073 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.041750800000000005, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 6.0, "error_handling": 8.0, "readability": 7.0, "docs": 5.0}, "reason": "The code is cleanly split into parser, text helpers, config model and errors, with positioned parse errors and an iterative cycle-safe interpolation. The README is terse, there are almost no docstrings on the public API, and all 32 tests sit in a single file."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.5490 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.051661200000000004, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 6.0, "docs": 3.0}, "reason": "The code is cleanly split into parser, quoting, config and error modules, and it reports errors with line and column positions. The tests cover many edge cases. Readability suffers from dense logic with few comments, and the README is only a short usage snippet with no description of the dialect's syntax or limits."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.6007 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.05889320000000001, "overall": 8.0, "scores": {"architecture": null, "tests": null, "error_handling": null, "readability": null, "docs": null}, "reason": "A small, cleanly layered INI library with a round-trip-preserving editor, precise line/column parse errors and thorough edge-case tests; it loses points for sparse docstrings on public methods and a README that only sketches the format and its limits."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.6596 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0582259, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 7.0, "docs": 4.0}, "reason": "Well-structured, dependency-free INI parser with a round-trip editor, protections against interpolation cycles and expansion bombs, and thorough edge-case tests, but the README is minimal and public API methods have almost no docstrings."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.7178 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0527194, "overall": 5.0, "scores": {"architecture": 6.0, "tests": 7.0, "error_handling": 8.0, "readability": 5.0, "docs": 1.0}, "reason": "The parser is solid and the tests are thorough. Error handling gives line and column positions, and the round-trip editing is careful. The README is a stub that wrongly says \"Not implemented yet\", the code has almost no docstrings, and everything sits in one dense module with some odd test code."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.7705 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.04182519999999999, "overall": 7.0, "scores": {"architecture": 8.0, "tests": 7.0, "error_handling": 8.0, "readability": 7.0, "docs": 3.0}, "reason": "The parser is cleanly split into modules and reports precise line and column errors, with dense but meaningful edge-case tests, but the README is minimal and its example has broken newlines, and the docstrings are sparse."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.8123 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0468474, "overall": 7.0, "scores": {"architecture": 7.0, "tests": 8.0, "error_handling": 8.0, "readability": 6.0, "docs": 3.0}, "reason": "The parser has a clean split into modules, precise line/column errors and thorough edge-case tests, but the README is two lines and most methods have no docstrings or comments, so the dialect's rules are hard to learn."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.8592 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.049777100000000005, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 7.0, "docs": 6.0}, "reason": "A compact, well-separated semver library with a thorough SemVer 2.0 and range implementation, strong edge-case and invalid-input tests, and deliberate ValueErrors. Docs are brief and some code is dense, and a few tests sit after the `__main__` guard."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.9090 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.071627, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 7.0, "docs": 6.0}, "reason": "A compact, well-separated SemVer library with a correct precedence implementation and thorough edge-case and invalid-input tests, though docstrings are sparse and the README is brief."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $42.9806 spent or reserved of $45.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.050800200000000004, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 8.0, "docs": 5.0}, "reason": "Compact, well-structured semver library with careful parsing and range logic, thorough edge-case tests, and clear ValueError messages, but the README is minimal and some docstrings are missing."}
+== inilite-with-diet
+model   task     arm   n  err  score  sd   min  max  wall_s  solve_s  calls  ctx0     tokens       tok@solve    after%  $total  $/run  x$  qual  eff  note
+sonnet  inilite  with  3  0    1.0    0.0  1.0  1.0  873.9   217.967  70.0   40510.0  7402889.667  1366850.333  76%     7.1117  2.371  -   0.7   -    n<5: not publishable; 1: autopilot NOT engaged
+== inilite-with-main
+model   task     arm   n  err  score  sd   min  max  wall_s   solve_s  calls   ctx0     tokens       tok@solve    after%  $total  $/run  x$  qual   eff  note
+sonnet  inilite  with  3  0    1.0    0.0  1.0  1.0  594.133  205.467  54.333  49979.0  5632106.667  1326174.667  74%     5.6091  1.87   -   0.767  -    n<5: not publishable; 1: autopilot NOT engaged
+== inilite-without
+model   task     arm      n  err  score  sd   min  max  wall_s   solve_s  calls  ctx0       tokens      tok@solve   after%  $total  $/run  x$    qual   eff   note
+sonnet  inilite  without  3  0    1.0    0.0  1.0  1.0  190.067  142.7    13.0   25777.667  604602.667  546910.667  11%     1.2801  0.427  x1.0  0.633  x1.0  n<5: not publishable
+== semver-with-diet
+model   task    arm   n  err  score  sd   min  max  wall_s   solve_s  calls   ctx0       tokens       tok@solve   after%  $total  $/run  x$  qual  eff  note
+sonnet  semver  with  3  0    1.0    0.0  1.0  1.0  173.867  93.1     22.333  38700.333  1292213.667  406254.667  68%     1.5243  0.508  -   0.8   -    n<5: not publishable
+Diet Arena finished. Tell autopilot that the Arena is done.

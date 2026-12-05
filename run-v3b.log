@@ -1,0 +1,15 @@
+  plugin from 9ad3f5f Autopilot: rigour by size and a fixed finish pass for small projects
+~\source\repos\claude-code-autopilot-src\arena-runs\v3b-20261202\minisql-with-diet3\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v3b-20261202\minisql-with-diet3\minisql-with-2
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $60.8877 spent or reserved of $67.00 cap; this run's budget $3.0
+{"wall_s": 925.0, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 3403905, "cost_usd": 2.4173545, "num_turns": 38, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $63.3050 spent or reserved of $67.00 cap; this run's budget $3.0
+{"wall_s": 353.7, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 1717518, "cost_usd": 0.9420514000000001, "num_turns": 22, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $64.2471 spent or reserved of $67.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0501873, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 9.0, "readability": 7.0, "docs": 9.0}, "reason": "A cleanly layered mini SQL engine (lexer, parser, expression evaluator, storage, database) with a thorough README, a deliberate error model with atomic statements and rollback, and extensive edge-case tests. The weaknesses are that `_select` is long and tuple-indexed AST nodes make parts of it dense."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $64.2973 spent or reserved of $67.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.050442499999999994, "overall": 8.0, "scores": {"architecture": 8.0, "tests": 8.0, "error_handling": 8.0, "readability": 7.0, "docs": 8.0}, "reason": "This is a well-layered mini SQL engine (lexer, parser, expression evaluator, engine, storage) with atomic statements, positioned syntax errors, a thorough README and substantial edge-case tests, though it has some quirks: a `{table}` placeholder replaced after the fact, a bare `AssertionError`, a dense sort key and a few long functions."}
+== minisql-with-diet3
+model   task     arm   n  err  score  sd     min     max  wall_s  solve_s  calls  ctx0     tokens     tok@solve  after%  $total  $/run  x$  qual  eff  note
+sonnet  minisql  with  2  0    0.997  0.004  0.9937  1.0  639.35  327.6    27.0   47436.0  2805490.5  1175772.5  52%     3.3594  1.68   -   0.8   -    n<5: not publishable
+Diet Arena finished. Tell autopilot that the Arena is done.

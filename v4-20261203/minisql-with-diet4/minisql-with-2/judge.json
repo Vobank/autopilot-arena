@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0505378,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 9.0
+  },
+  "reason": "This is a well-layered mini SQL engine (lexer, parser, expressions, schema, engine, storage) with atomic statements, precise error positions, a thorough README that states its limits, and extensive edge-case tests. The dense, terse code and some hacks like `getattr` on `unique_cache` keep readability down."
+}

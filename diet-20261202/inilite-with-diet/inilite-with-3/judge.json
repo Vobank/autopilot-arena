@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.041750800000000005,
+  "overall": 7.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 6.0,
+    "error_handling": 8.0,
+    "readability": 7.0,
+    "docs": 5.0
+  },
+  "reason": "The code is cleanly split into parser, text helpers, config model and errors, with positioned parse errors and an iterative cycle-safe interpolation. The README is terse, there are almost no docstrings on the public API, and all 32 tests sit in a single file."
+}

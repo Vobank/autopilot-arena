@@ -1,0 +1,3 @@
+session=b54a7671-3888-4e9a-b85b-90da60cc2c32
+at=1795762950
+6 stop attempts in a row without progress (no log entry or no change to the project's files): autopilot is spinning and is now OFF to save limits. Update the autopilot log (~/source/repos/claude-code-autopilot-src/arena-runs/v3/semver-with-1/workspace/.claude/autopilot/log.md) and briefly explain to the user, in their language, what blocks progress and what you need from them.

@@ -1,0 +1,15 @@
+  plugin from 9ad3f5f Autopilot: rigour by size and a fixed finish pass for small projects
+~\source\repos\claude-code-autopilot-src\arena-runs\v3-20261202\minisql-with-diet3\minisql-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\v3-20261202\minisql-with-diet3\minisql-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\v3-20261202\minisql-with-diet3\minisql-with-3
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $60.7998 spent or reserved of $67.00 cap; this judgement's budget $0.5
+{"error": "no valid overall score (1-10) in the judge's answer", "model": "sonnet", "cost_usd": 0.035569300000000005}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $60.8354 spent or reserved of $67.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0260597, "overall": 2.0, "scores": {"architecture": 2.0, "tests": 1.0, "error_handling": 2.0, "readability": 4.0, "docs": 2.0}, "reason": "The submission is only a stub: a Database class whose methods all raise NotImplementedError, two empty exception classes, a one-line README that says 'Not implemented yet', and no tests."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $60.8615 spent or reserved of $67.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.026195200000000002, "overall": 2.0, "scores": {"architecture": 2.0, "tests": 1.0, "error_handling": 2.0, "readability": 4.0, "docs": 2.0}, "reason": "The submission is only a stub: a Database class whose methods all raise NotImplementedError, two empty exception classes, no tests, and a one-line README saying it is not implemented."}
+== minisql-with-diet3
+model    task     arm   n  err  score  sd  min  max  wall_s  solve_s  calls  ctx0  tokens  tok@solve  after%  $total  $/run  x$  qual  eff  note
+sonnet   minisql  with  0  0    -      -   -    -    -       -        -      -     -       -          -       0       -      -   -     -    n<5: not publishable
+unknown  minisql  with  0  0    -      -   -    -    -       -        -      -     -       -          -       0       -      -   -     -    n<5: not publishable
+Diet Arena finished. Tell autopilot that the Arena is done.

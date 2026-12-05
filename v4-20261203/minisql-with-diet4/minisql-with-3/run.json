@@ -1,0 +1,7 @@
+{
+  "task": "minisql",
+  "arm": "with",
+  "n": 3,
+  "created": 1796274619,
+  "model": "sonnet"
+}

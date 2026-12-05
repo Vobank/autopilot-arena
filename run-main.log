@@ -1,0 +1,106 @@
+Testing main at 1f83edb flag-guard: review 5 ΓÇö clustered git dry runs (-dn, -ndx, -rn), folders-only globs and env -C are allowed; guard after the taint check in PreToolUse
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-with-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-with-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-with-5
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-without-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-without-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-without-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-without-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\cron-without-5
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-with-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-with-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-with-5
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-without-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-without-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-without-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-without-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\sonnet\semver-without-5
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $4.5145 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 256.1, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 84105, "cost_usd": 0.7227176999999999, "num_turns": 1, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $5.2372 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 437.8, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 98881, "cost_usd": 1.0433818000000001, "num_turns": 1, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $6.2806 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 187.4, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 1635530, "cost_usd": 0.5402963, "num_turns": 29, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $6.8209 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 317.7, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 263403, "cost_usd": 1.1119506999999997, "num_turns": 3, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $7.9329 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 248.6, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 221696, "cost_usd": 1.0986762000000005, "num_turns": 2, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $9.0315 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 108.0, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 322934, "cost_usd": 0.2589642, "num_turns": 12, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $9.2905 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 104.5, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 356607, "cost_usd": 0.25221089999999996, "num_turns": 12, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $9.5427 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 105.3, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 277644, "cost_usd": 0.2503247, "num_turns": 11, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $9.7930 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 119.7, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 283521, "cost_usd": 0.2628467, "num_turns": 10, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $10.0559 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 86.6, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 186317, "cost_usd": 0.205707, "num_turns": 8, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $10.2616 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 133.5, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 892449, "cost_usd": 0.40533159999999996, "num_turns": 16, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $10.6669 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 119.2, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 1122936, "cost_usd": 0.40500359999999996, "num_turns": 20, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $11.0719 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 487.6, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 97869, "cost_usd": 0.9093647, "num_turns": 1, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $11.9813 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 490.3, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 117708, "cost_usd": 1.4279291, "num_turns": 1, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $13.4092 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 126.9, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 759406, "cost_usd": 0.3942127, "num_turns": 15, "engaged": true}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $13.8034 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 81.0, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 253704, "cost_usd": 0.2050742, "num_turns": 11, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $14.0085 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 96.2, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 275626, "cost_usd": 0.24696, "num_turns": 11, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $14.2555 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 86.4, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 266577, "cost_usd": 0.21816619999999998, "num_turns": 10, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $14.4736 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 99.7, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 323773, "cost_usd": 0.26004109999999997, "num_turns": 11, "engaged": null}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $14.7337 spent or reserved of $50.00 cap; this run's budget $3.0
+{"wall_s": 88.5, "exit_code": 0, "timed_out": false, "model": "sonnet", "budget_usd": 3.0, "tokens": 303415, "cost_usd": 0.22374589999999994, "num_turns": 11, "engaged": null}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 76, "total": 77, "score": 0.987, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 77, "total": 77, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+{"passed": 17, "total": 17, "score": 1.0, "error": null, "timed_out": false}
+model   task    arm      n  err  score  sd     min    max  wall_s  tokens    $total  $/run  note
+sonnet  cron    with     5  0    1.0    0.0    1.0    1.0  289.52  460723.0  4.517   0.903
+sonnet  cron    without  5  0    0.997  0.006  0.987  1.0  104.82  285404.6  1.2301  0.246
+sonnet  semver  with     5  0    1.0    0.0    1.0    1.0  271.5   598073.6  3.5418  0.708
+sonnet  semver  without  5  0    1.0    0.0    1.0    1.0  90.36   284619.0  1.154   0.231
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-with-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-with-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-with-5
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-without-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-without-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-without-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-without-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\cron-without-5
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-with-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-with-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-with-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-with-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-with-5
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-without-1
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-without-2
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-without-3
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-without-4
+~\source\repos\claude-code-autopilot-src\arena-runs\main-20261201\haiku\semver-without-5
