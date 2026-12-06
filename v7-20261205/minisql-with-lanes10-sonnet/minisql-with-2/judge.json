@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.1132808,
+  "overall": 8.5,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 9.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 9.0
+  },
+  "reason": "This is a well-layered mini SQL engine (lexer, parser, expression evaluation, engine, storage) with atomic statements and a thorough test suite covering edge cases, failures and persistence, plus a README that states its limits; the main weaknesses are a dense, long `_do_select` and sparse docstrings."
+}

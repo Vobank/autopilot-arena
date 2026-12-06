@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.11237739999999999,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 9.0
+  },
+  "reason": "This is a well-layered mini SQL engine (lexer, parser, expression compiler, query, catalog, storage) with thorough edge-case and failure tests and a README that documents the API, errors and limits. The tuple-based AST and terse test style cost some readability, and I only read the parser, tests and README, not the other modules."
+}

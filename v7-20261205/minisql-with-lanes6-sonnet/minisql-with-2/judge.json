@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.0673316,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 9.0
+  },
+  "reason": "This is a well-structured mini SQL engine with separate lexer, parser, expression, executor, table and storage modules. It has atomic statements, positioned syntax errors, a thorough README and a detailed test suite. The `select` function is long and dense, and the code has few docstrings and comments."
+}

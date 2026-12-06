@@ -1,0 +1,3 @@
+{"v":1,"t":1796515376,"round":1,"ev":"round","why":"","progress":true,"idle":0,"head":"66dd82924537bf70bf5ed05b894375e76cd9b6cc","ready":null,"item":"","five":null,"week":null,"lim_age":null,"dt":null,"run":"autopilot-start-20261206-0057","wt":false}
+{"v":1,"t":1796515382,"round":2,"ev":"round","why":"wait","progress":false,"idle":0,"head":"66dd82924537bf70bf5ed05b894375e76cd9b6cc","ready":null,"item":"","five":null,"week":null,"lim_age":null,"dt":6,"run":"autopilot-start-20261206-0057","wt":false}
+{"v":1,"t":1796515607,"round":3,"ev":"off","why":"other","progress":null,"idle":null,"head":"","ready":null,"item":"","five":null,"week":null,"lim_age":null,"dt":225,"run":"autopilot-start-20261206-0057","wt":false}

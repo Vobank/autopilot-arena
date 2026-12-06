@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.1242933,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 8.0,
+    "error_handling": 9.0,
+    "readability": 7.0,
+    "docs": 9.0
+  },
+  "reason": "The code is cleanly split into lexer, parser, executor, storage and database modules, and statements are atomic with immutable table state. The tests cover many edge cases and failures, including error positions, corrupt files, write failures and transactions. The README is thorough and states its limits. The long `_select` function and the dense, terse tests keep readability and tests from scoring higher."
+}

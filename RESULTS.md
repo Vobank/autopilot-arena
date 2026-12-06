@@ -184,3 +184,30 @@ sonnet   minisql  with  0  0    -      -   -    -    -       -        -      -  
 unknown  minisql  with  0  0    -      -   -    -    -       -        -      -     -       -          -       0       -      -   n<5: not publishable
 ```
 
+### v7-20261205/minisql-with-lanes1-sonnet
+
+```
+model   task     arm   n  err  score  sd     min     max  wall_s   solve_s  calls  ctx0     tokens     tok@solve  after%  $total  $/run  x$  note
+sonnet  minisql  with  2  0    0.997  0.004  0.9937  1.0  1070.25  524.45   38.5   42942.5  4662768.5  1934749.5  57%     4.5913  2.296  -   n<5: not publishable
+```
+
+### v7-20261205/minisql-with-lanes3-sonnet
+
+```
+model   task     arm   n  err  score  sd     min     max  wall_s  solve_s  calls  ctx0     tokens     tok@solve  after%  $total  $/run  x$  note
+sonnet  minisql  with  2  0    0.994  0.009  0.9874  1.0  1069.4  345.8    42.0   42927.0  4673375.5  1368998.5  69%     4.2313  2.116  -   n<5: not publishable
+```
+
+### v7-20261205/minisql-with-lanes6-sonnet
+
+```
+model   task     arm   n  err  score  sd   min     max     wall_s  solve_s  calls  ctx0     tokens     tok@solve  after%  $total  $/run  x$  note
+sonnet  minisql  with  2  0    0.987  0.0  0.9874  0.9874  741.3   350.05   33.5   42942.0  3865939.0  1321381.0  66%     3.5641  1.782  -   n<5: not publishable
+```
+
+### v7-20261205/minisql-with-lanes10-sonnet
+
+```
+model   task     arm   n  err  score  sd     min     max     wall_s  solve_s  calls  ctx0     tokens     tok@solve  after%  $total  $/run  x$  note
+sonnet  minisql  with  2  0    0.991  0.004  0.9874  0.9937  889.95  373.95   37.0   42934.5  4296943.5  1764783.0  60%     4.0688  2.034  -   n<5: not publishable
+```
