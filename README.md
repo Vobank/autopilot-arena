@@ -16,7 +16,7 @@ replaced with `~` and the machine name with `my-pc`; nothing else was changed.
 | `diet-20261202` | 02.12 | "token diet": the same work for fewer tokens (inilite, semver) |
 | `v2-20261202` … `v3b-20261202` | 02.12 | minisql with and without, the diet branch rounds |
 | `v4-20261203` | 03.12 | minisql: Sonnet reviewer instead of Opus |
-| `v5-20261203` | 03.12 | minisql: Convergence and after-solve spending (after% 68–74% → 37%) |
+| `v5-20261203` | 03.12 | minisql: Convergence and after-solve spending (n=2; the 68–74% → 37% after-solve share was read from the run logs by hand — the efficiency files in this folder report 0%, so do not quote it) |
 | `v6-*` | 04–05.12 | not completed: an invalid API key (401, $0 spent), then a session kill and an exhausted cost guard |
 | `v7-20261205` | 05–06.12 | parallel helper agents: lanes = 1, 3, 6, 10 on the same task (minisql, Sonnet, 2 runs each); `failed-killed-1517` is a lanes=10 run whose process was killed mid-run, re-run from scratch |
 
