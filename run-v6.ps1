@@ -1,4 +1,4 @@
-# Autopilot Arena v6 (prepared 04.12 by autopilot; started by the user, or by autopilot on the user's word):
+﻿# Autopilot Arena v6 (prepared 04.12 by autopilot; started by the user, or by autopilot on the user's word):
 #   main 326269c+ = SKILL.md half as long (33.8 -> 16.9 KB), Convergence only for the exact verdict "nits only",
 #   natural switch-off phrases, 45 s signing timeout. minisql x2 on sonnet and x2 on haiku.
 # Measures: E2 (start context: v5 had 48k vs 29k bare), E5 (idle Stop-hook returns), E6 (reviewer vs main work, now
