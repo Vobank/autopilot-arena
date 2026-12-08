@@ -1,4 +1,4 @@
-# Арена с подписки: один раз сохранить токен подписки Claude (вместо ключа API).
+﻿# Арена с подписки: один раз сохранить токен подписки Claude (вместо ключа API).
 # Запуск в PowerShell:
 #   Get-Content -Raw "$HOME\source\repos\claude-code-autopilot-src\arena-runs\arena-token-setup.ps1" | Invoke-Expression
 # 1) Скрипт запускает "claude setup-token": откроется браузер, войдите тем же аккаунтом, что и в Claude Code.

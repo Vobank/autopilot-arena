@@ -1,4 +1,4 @@
-# Autopilot Arena v4 (03.12 morning, user allowed a new Arena budget): minisql, 3 runs per arm.
+﻿# Autopilot Arena v4 (03.12 morning, user allowed a new Arena budget): minisql, 3 runs per arm.
 #   diet4      = idea/token-diet 09a9058 (finish pass written by the main session, review on opus)
 #   sonnetrev  = idea/diet-sonnet-review 1624256 (the same, review on sonnet)
 # Compare with v2 without $0.81/qual 7.3, diet2 $2.28/8.3, v3 diet3 $1.68/8.0.
