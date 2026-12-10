@@ -19,11 +19,51 @@ replaced with `~` and the machine name with `my-pc`; nothing else was changed.
 | `v5-20261203` | 03.12 | minisql: Convergence and after-solve spending (n=2; the 68–74% → 37% after-solve share was read from the run logs by hand — the efficiency files in this folder report 0%, so do not quote it) |
 | `v6-*` | 04–05.12 | not completed: an invalid API key (401, $0 spent), then a session kill and an exhausted cost guard |
 | `v7-20261205` | 05–06.12 | parallel helper agents: lanes = 1, 3, 6, 10 on the same task (minisql, Sonnet, 2 runs each); `failed-killed-1517` is a lanes=10 run whose process was killed mid-run, re-run from scratch |
+| `v8-20261210-commonmark` | 10.12 | the first long task: a CommonMark 0.31.2 converter (652 spec examples), autopilot with a 3-hour deadline vs plain Claude Code, Sonnet, 3 runs each |
+| `v8-20261210-failed-*` | 10.12 | two stopped attempts of v8: the author's global CLAUDE.md reached every run (`failed-claudemd-leak`), and an agent's `taskkill /IM python.exe` killed the harness (`failed-agent-killed-python`) |
 
 Each run folder holds `prompt.md`, `run.json` (task, arm, model, settings), `result.json` (wall time, tokens, cost,
 turns), `score.json` (hidden tests), `judge.json` (blind quality score, when judged), `transcript.jsonl` (the whole
 Claude Code session) and `workspace/` (the code it produced). The `run-*.ps1` scripts are the exact commands used;
 `RESULTS.md` is the `arena.py report` of every folder.
+
+## v8 in short (10.12.2026)
+
+Task `commonmark`: write a CommonMark 0.31.2 Markdown-to-HTML converter in pure Python (standard library only). Hidden
+tests: the 652 examples of the spec, scored with the spec's own HTML normalisation. Same prompt for both arms; `with`
+adds only `/autopilot:autopilot for 180 minutes`. Sonnet, 3 runs per arm, every run in a fresh workspace on a drive
+outside the home folder. **n = 3 per arm: a direction, not proof** (the report marks it "not publishable").
+
+| | without autopilot | with autopilot |
+|---|---|---|
+| hidden tests passed | 652, 650, 652 of 652 | 652, 652, 652 of 652 |
+| time to stop | 4.1, 3.9, 15.0 min | 22.2, 28.7, 22.3 min |
+| first "done" (first attempt to end the turn) | 4.1, 3.9, 7.0 min | 7.3, 11.8, 6.6 min |
+| cost (Claude Code estimate) | $0.58, $0.59, $0.74 | $1.79, $1.94, $1.43 |
+| blind judge (quality / 10) | 5, 4, 4 | 8, 8, 8 |
+
+What it shows, honestly:
+
+- **The hidden tests do not separate the arms.** Plain Claude Code wrote a working CommonMark converter in about four
+  minutes: this task is not long for this model, which knows the reference algorithm. The hypothesis that plain
+  Claude Code stops with an early "Done!" on long work is **not confirmed here** — its "done" was done.
+- **Quality does.** The blind judge, who sees only the final code under a random label, gave every autopilot run 8 and
+  the plain runs 4–5: autopilot's extra 15–20 minutes went into the full spec suite as tests plus fuzz and edge cases,
+  a README with usage and limits, and a cleaner module split. The plain runs shipped a few smoke tests and a README that
+  still said "Not implemented yet" in two of three runs.
+- **Cost: about 2.7 times as much** ($1.72 against $0.64 per run on average), about three times the wall time on average.
+- **The 3-hour mode was not measured.** All three autopilot runs ended after 22–29 minutes with autopilot still on:
+  in headless `claude -p` a stop that the Stop hook lets through while a background reviewer runs ended the process
+  (the last rounds of each `workspace/.claude/autopilot/flight.jsonl` say `why: wait`). That is an autopilot bug,
+  reported as Vobank/claude-code-autopilot#24. A measurement of hours needs that fixed and a task with no well-known
+  reference implementation.
+- **The 30-minute snapshots stayed empty**: every run had ended before the first one. Progress over time is in the
+  commits (`solve_s` in RESULTS.md: the first commit that already scored the final score: 7.5 min with, 4.9 min
+  without on average).
+- **Earlier results carry a caveat.** Claude Code reads `CLAUDE.md` files of every folder above the session's folder,
+  so runs whose workspace sat under the home folder — every Arena run before v8 — had the author's global instructions
+  (git workflow rules) in context, in both arms. The harness now refuses such a root.
+- The weekly limit rose from 48% to about 53% during the measured attempt (the stop at 60% did not trip).
 
 ## v7 in short
 

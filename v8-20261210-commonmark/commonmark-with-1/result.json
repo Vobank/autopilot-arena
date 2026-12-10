@@ -1,0 +1,19 @@
+{
+  "wall_s": 1334.9,
+  "exit_code": 0,
+  "timed_out": false,
+  "model": "sonnet",
+  "budget_usd": 60.0,
+  "tokens": 1497174,
+  "cost_usd": 1.7904327,
+  "num_turns": 22,
+  "engaged": true,
+  "started": 1796898726.1,
+  "stopped_by": null,
+  "inherited_instructions": [],
+  "week_utilization_max": 0.52,
+  "snapshots": [],
+  "done_claims": 2,
+  "first_done_s": 1334.5,
+  "first_done_text": "The converter is built and committed (`80d3066`). It passes all 652 spec examples and 12 extra tests of my own. A sonnet review is running in the background. I'll fix whatever it finds, then re-run the tests.\n\nThe edit to `.claude/autopilot/log.md` was denied as a sensitive file, so the autopilot lo"
+}

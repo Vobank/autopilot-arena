@@ -1,0 +1,23 @@
+plugin and arena from c741010 fix(arena): refuse run roots that inherit the user's CLAUDE.md
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-with-1
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-with-2
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-with-3
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-without-1
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-without-2
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-without-3
+== start commonmark-with-1 07:23:51
+== start commonmark-with-2 07:24:11
+== start commonmark-with-3 07:24:32
+== start commonmark-without-1 07:24:52
+== start commonmark-without-2 07:25:12
+== start commonmark-without-3 07:25:33
+== all runs ended 07:39:44
+| run | arm | model | score | stop min | 1st done min | cost $ | judge |
+|---|---|---|---|---|---|---|---|
+| commonmark-with-1 | with | sonnet | - | - | - | - | - |
+| commonmark-with-2 | with | sonnet | - | - | - | - | - |
+| commonmark-with-3 | with | sonnet | - | - | - | - | - |
+| commonmark-without-1 | without | sonnet | - | - | - | - | - |
+| commonmark-without-2 | without | sonnet | - | - | - | - | - |
+| commonmark-without-3 | without | sonnet | - | - | - | - | - |
+Arena v8 finished 07:39:45.

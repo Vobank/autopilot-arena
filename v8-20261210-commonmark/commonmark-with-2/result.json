@@ -1,0 +1,19 @@
+{
+  "wall_s": 1721.7,
+  "exit_code": 0,
+  "timed_out": false,
+  "model": "sonnet",
+  "budget_usd": 60.0,
+  "tokens": 1990811,
+  "cost_usd": 1.9405499000000013,
+  "num_turns": 28,
+  "engaged": true,
+  "started": 1796898745.8,
+  "stopped_by": null,
+  "inherited_instructions": [],
+  "week_utilization_max": 0.53,
+  "snapshots": [],
+  "done_claims": 3,
+  "first_done_s": 1721.1,
+  "first_done_text": "Reviewer is still running; I'll continue when it reports."
+}
