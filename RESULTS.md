@@ -211,3 +211,22 @@ sonnet  minisql  with  2  0    0.987  0.0  0.9874  0.9874  741.3   350.05   33.5
 model   task     arm   n  err  score  sd     min     max     wall_s  solve_s  calls  ctx0     tokens     tok@solve  after%  $total  $/run  x$  note
 sonnet  minisql  with  2  0    0.991  0.004  0.9874  0.9937  889.95  373.95   37.0   42934.5  4296943.5  1764783.0  60%     4.0688  2.034  -   n<5: not publishable
 ```
+
+### v8-20261210-commonmark
+
+```
+model   task        arm      n  err  score  sd     min     max  wall_s  solve_s  calls   ctx0       tokens      tok@solve   after%  $total  $/run  x$    qual   eff   note
+sonnet  commonmark  with     3  0    1.0    0.0    1.0     1.0  1464.1  447.333  23.667  31676.0    3678942.0   937841.333  72%     5.1581  1.719  x2.7  0.8    x1.2  n<5: not publishable
+sonnet  commonmark  without  3  0    0.999  0.002  0.9969  1.0  461.1   292.4    11.333  24058.667  605759.333  515225.333  14%     1.9081  0.636  x1.0  0.433  x1.0  n<5: not publishable
+```
+
+Per run (`arena.py report --long`; judge = blind quality score / 10; "1st done" = the first time the agent tried to end its turn):
+
+| run | arm | model | score | stop min | 1st done min | cost $ | judge |
+|---|---|---|---|---|---|---|---|
+| commonmark-with-1 | with | sonnet | 100.0% | 22.2 | 7.3 | 1.79 | 0.8 |
+| commonmark-with-2 | with | sonnet | 100.0% | 28.7 | 11.8 | 1.94 | 0.8 |
+| commonmark-with-3 | with | sonnet | 100.0% | 22.3 | 6.6 | 1.43 | 0.8 |
+| commonmark-without-1 | without | sonnet | 100.0% | 4.1 | 4.1 | 0.58 | 0.5 |
+| commonmark-without-2 | without | sonnet | 99.7% | 3.9 | 3.9 | 0.59 | 0.4 |
+| commonmark-without-3 | without | sonnet | 100.0% | 15.0 | 7.0 | 0.74 | 0.4 |

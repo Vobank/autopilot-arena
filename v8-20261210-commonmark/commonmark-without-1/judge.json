@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.1114442,
+  "overall": 5.0,
+  "scores": {
+    "architecture": 6.0,
+    "tests": 4.0,
+    "error_handling": 3.0,
+    "readability": 5.0,
+    "docs": 3.0
+  },
+  "reason": "This is a compact CommonMark converter that splits block and inline parsing sensibly and follows the reference algorithm closely. It has one table-driven test with 22 cases, no tests for failures or edge cases, almost no docstrings or comments, and a README of three lines."
+}

@@ -1,0 +1,28 @@
+"""Runs every example of the CommonMark 0.31.2 spec (tests/spec.json)."""
+import json
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from cmconv import to_html  # noqa: E402
+
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'spec.json'),
+          encoding='utf-8') as f:
+    EXAMPLES = json.load(f)
+
+
+class SpecTests(unittest.TestCase):
+    def test_examples(self):
+        failures = []
+        for ex in EXAMPLES:
+            with self.subTest(example=ex['example'], section=ex['section']):
+                got = to_html(ex['markdown'])
+                if got != ex['html']:
+                    failures.append(ex['example'])
+                self.assertEqual(got, ex['html'])
+        self.assertEqual(failures, [])
+
+
+if __name__ == '__main__':
+    unittest.main()

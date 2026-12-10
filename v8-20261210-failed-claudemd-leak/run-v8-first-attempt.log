@@ -1,0 +1,13 @@
+plugin and arena from a190ead feat(arena): long-horizon task commonmark, snapshots, weekly-limit guard, first-done time
+~/source/repos/claude-code-autopilot-src/arena-runs/v8-20261210-commonmark\commonmark-with-1
+~/source/repos/claude-code-autopilot-src/arena-runs/v8-20261210-commonmark\commonmark-with-2
+~/source/repos/claude-code-autopilot-src/arena-runs/v8-20261210-commonmark\commonmark-with-3
+~/source/repos/claude-code-autopilot-src/arena-runs/v8-20261210-commonmark\commonmark-without-1
+~/source/repos/claude-code-autopilot-src/arena-runs/v8-20261210-commonmark\commonmark-without-2
+~/source/repos/claude-code-autopilot-src/arena-runs/v8-20261210-commonmark\commonmark-without-3
+== start commonmark-with-1 07:03:35
+== start commonmark-with-2 07:03:55
+== start commonmark-with-3 07:04:15
+== start commonmark-without-1 07:04:36
+== start commonmark-without-2 07:04:56
+== start commonmark-without-3 07:05:16

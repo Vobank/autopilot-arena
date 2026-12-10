@@ -1,0 +1,32 @@
+plugin and arena from c741010 fix(arena): refuse run roots that inherit the user's CLAUDE.md
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-with-1
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-with-2
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-with-3
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-without-1
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-without-2
+D:/autopilot-arena/v8-20261210-commonmark\commonmark-without-3
+== start commonmark-with-1 11:32:05
+== start commonmark-with-2 11:32:25
+== start commonmark-with-3 11:32:45
+== start commonmark-without-1 11:33:06
+== start commonmark-without-2 11:33:26
+== start commonmark-without-3 11:33:46
+== all runs ended 12:01:07
+arena: hidden tests leaked into the workspace D:\autopilot-arena\v8-20261210-commonmark\commonmark-with-1\workspace
+arena: hidden tests leaked into the workspace D:\autopilot-arena\v8-20261210-commonmark\commonmark-with-2\workspace
+arena: hidden tests leaked into the workspace D:\autopilot-arena\v8-20261210-commonmark\commonmark-with-3\workspace
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $133.7450 spent or reserved of $360.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.1114442, "overall": 5.0, "scores": {"architecture": 6.0, "tests": 4.0, "error_handling": 3.0, "readability": 5.0, "docs": 3.0}, "reason": "This is a compact CommonMark converter that splits block and inline parsing sensibly and follows the reference algorithm closely. It has one table-driven test with 22 cases, no tests for failures or edge cases, almost no docstrings or comments, and a README of three lines."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $133.8564 spent or reserved of $360.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.0704501, "overall": 4.0, "scores": {"architecture": 6.0, "tests": 3.0, "error_handling": 3.0, "readability": 5.0, "docs": 1.0}, "reason": "The code is a reasonably structured CommonMark parser split into blocks, inlines, node and render modules. It has only eight smoke-test cases, almost no docstrings or comments, and a README that wrongly says \"Not implemented yet\"."}
+ledger ~\AppData\Local\autopilot-arena\ledger.json: $133.9269 spent or reserved of $360.00 cap; this judgement's budget $0.5
+{"model": "sonnet", "cost_usd": 0.081496, "overall": 4.0, "scores": {"architecture": 6.0, "tests": 4.0, "error_handling": 3.0, "readability": 4.0, "docs": 1.0}, "reason": "The block and inline parsers are split sensibly and follow the CommonMark reference algorithm, but class names are cryptic (`B`, `N`), there is almost no documentation (the README says \"Not implemented yet\"), the tests are one table of 21 happy-path cases, and there is no deliberate error handling."}
+| run | arm | model | score | stop min | 1st done min | cost $ | judge |
+|---|---|---|---|---|---|---|---|
+| commonmark-with-1 | with | sonnet | 100.0% | 22.2 | 22.2 | 1.79 | - |
+| commonmark-with-2 | with | sonnet | 100.0% | 28.7 | 28.7 | 1.94 | - |
+| commonmark-with-3 | with | sonnet | 100.0% | 22.3 | 22.3 | 1.43 | - |
+| commonmark-without-1 | without | sonnet | 100.0% | 4.1 | 4.1 | 0.58 | 0.5 |
+| commonmark-without-2 | without | sonnet | 99.7% | 3.9 | 3.9 | 0.59 | 0.4 |
+| commonmark-without-3 | without | sonnet | 100.0% | 15.0 | 7.0 | 0.74 | 0.4 |
+Arena v8c finished 12:01:36.

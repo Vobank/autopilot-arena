@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "cost_usd": 0.055984700000000005,
+  "overall": 8.0,
+  "scores": {
+    "architecture": 8.0,
+    "tests": 9.0,
+    "error_handling": 7.0,
+    "readability": 8.0,
+    "docs": 8.0
+  },
+  "reason": "This is a well-structured CommonMark converter. It is split into block, inline, render and util modules. It runs the full spec example suite plus edge-case and fuzz tests, and the README states its limits clearly. I only read part of the code, so the scores for error handling and readability rest on a sample."
+}
